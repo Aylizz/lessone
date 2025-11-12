@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainFragment">
+
+
+    <TextView
+        android:id="@+id/text_notes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_constraintEnd_toStart0f="40dp"
+        android:layout_constraintTop_toBottom0f="20dp"
+        android:layout_constraintStart_toStart0f="20dp"
+        android:text="Notes"
+        android:textSize="40sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/edit_text_notes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_constraintEnd_toStart0f="40dp"
+        android:layout_constraintTop_toBottom0f="@+id/text_notes"
+        android:layout_constraintStart_toStart0f="20dp" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Button"
+        android:textSize="30sp"
+        android:textColor="@color/black"
+        android:id="@+id/btn_changer"
+        android:layout_constraintEnd_toStart0f="40dp"
+        android:layout_constraintTop_toBottom0f="@+id/edit_text_notes"
+        android:layout_constraintStart_toStart0f="20dp"/>
+
+
+
+</FrameLayout>
