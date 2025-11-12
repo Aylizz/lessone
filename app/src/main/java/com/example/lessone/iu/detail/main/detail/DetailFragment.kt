@@ -1,4 +1,4 @@
-package com.example.lessone
+package com.example.lessone.iu.detail.main.detail
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment

@@ -1,4 +1,4 @@
-package com.example.lessone
+package com.example.lessone.iu.detail.main
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge

@@ -1,10 +1,10 @@
-package com.example.lessone
+package com.example.lessone.iu.detail.main.adapter
 
-import androidx.recyclerview.widget.RecyclerView
 import android.view.ViewGroup
-import com.ika.com.example.lessone.databinding.ItemSerialBinding
+import androidx.recyclerview.widget.RecyclerView
+import com.example.lessone.SerialModel
 
-class SerialAdapter( val  serialList: ArrayList<SerialModel>, val onCLick: (SerialModel) -> Unit):
+class SerialAdapter(val  serialList: ArrayList<SerialModel>, val onCLick: (SerialModel) -> Unit):
     RecyclerView.Adapter<SerialAdapter.SerialViewHolder>() {
 
     override fun onCreateViewHolder(
@@ -29,7 +29,7 @@ class SerialAdapter( val  serialList: ArrayList<SerialModel>, val onCLick: (Seri
 
     inner class SerialViewHolder(private val binding:ItemSerialBinding):
         RecyclerView.ViewHolder(binding.root) {
-        fun onBind(serialMOdel:SerialModel) {
+        fun onBind(serialMOdel: SerialModel) {
             binding.tvName.text = serialMOdel.name
             binding.tvEpisode.text = serialModel.episode
             binding.tvDate.text = serialModel.date
