@@ -7,4 +7,4 @@ data class SerialModel(
     val name: String,
     val episode: String,
     val date: String,
-): Serializable
+) : Serializable

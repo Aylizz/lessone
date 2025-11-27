@@ -51,6 +51,16 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+    implementation(libs.androidx.navigation.fragment.ktx)
+    implementation(libs.androidx.navigation.ui.ktx)
+
+    implementation(libs.glide)
+
+    implementation(libs.lottie)
+
+    implementation("com.airbnb.android:lottie:2.1.6")
+
+    implementation("com.tbuonomo:dotsindicator:5.1.8")
 
     implementation("androidx.navigation:navigation-fragment:2.9.5")
     implementation("androidx.navigation:navigation-ui:2.9.5")
